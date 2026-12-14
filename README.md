@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Thoufic15/Two-Pointers/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0078-subsets](https://github.com/Thoufic15/Two-Pointers/tree/master/0078-subsets) |
 | [0283-move-zeroes](https://github.com/Thoufic15/Two-Pointers/tree/master/0283-move-zeroes) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Thoufic15/Two-Pointers/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Two Pointers
@@ -32,4 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Thoufic15/Two-Pointers/tree/master/0509-fibonacci-number) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Thoufic15/Two-Pointers/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Thoufic15/Two-Pointers/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
