@@ -7,15 +7,17 @@ class Solution {
          return ans;
         }
         public static void subs(int index,int[]nums,ArrayList<Integer>p,List<List<Integer>>ans){
-            if(index==nums.length){
-                if(!ans.contains(p)){
+            if(index==nums.length){ 
                 ans.add(new ArrayList<>(p));
-                }
                 return;
             }
             p.add(nums[index]);
        subs(index+1,nums,p,ans);
             p.remove(p.size()-1);
-            subs(index+1,nums,p,ans);
+            index=index+1;
+            while(index<nums.length&&nums[index]==nums[index-1]){
+                index++;
+            }
+            subs(index,nums,p,ans);
         }
 }
