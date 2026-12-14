@@ -1,6 +1,6 @@
 class Solution {
     public List<List<Integer>> subsetsWithDup(int[] nums) {
-        Arrays.sort(nums);
+       Arrays.sort(nums);
          List<List<Integer>>ans=new ArrayList<>();
         ArrayList<Integer>p=new ArrayList<>();
          subs(0,nums,p,ans);
