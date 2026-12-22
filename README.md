@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Thoufic15/Two-Pointers/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Thoufic15/Two-Pointers/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Thoufic15/Two-Pointers/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/Thoufic15/Two-Pointers/tree/master/0216-combination-sum-iii) |
 | [0283-move-zeroes](https://github.com/Thoufic15/Two-Pointers/tree/master/0283-move-zeroes) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Thoufic15/Two-Pointers/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Two Pointers
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Thoufic15/Two-Pointers/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Thoufic15/Two-Pointers/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Thoufic15/Two-Pointers/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/Thoufic15/Two-Pointers/tree/master/0216-combination-sum-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
