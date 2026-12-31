@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Thoufic15/Two-Pointers/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Thoufic15/Two-Pointers/tree/master/0216-combination-sum-iii) |
 | [0283-move-zeroes](https://github.com/Thoufic15/Two-Pointers/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/Thoufic15/Two-Pointers/tree/master/0485-max-consecutive-ones) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Thoufic15/Two-Pointers/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Thoufic15/Two-Pointers/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Two Pointers
